@@ -122,4 +122,4 @@ public class EnrollmentService {
         return String.format(Locale.ROOT, "%.1f", tenths / 10.0);//计算一共选的课的学分的的总和
     }
     }
-}
+
