@@ -105,11 +105,12 @@ public class ConsoleView {
                         + TextAlign.padRight(course.time().toString(), W_TIME)
                         + course.creditText() + " 学分");//展示课程信息
             }
+        }
             io.println("-".repeat(64));
             io.println("共 " + courses.size() + " 门课程，合计 " + totalCredits + " 学分。");
             io.println(SEPARATOR);
             io.println();
-        }
+
     }
     public void printResult(EnrollResult result) {
         if (result.isSuccess()) {
